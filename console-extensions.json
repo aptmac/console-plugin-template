@@ -16,5 +16,16 @@
       "perspective": "admin",
       "section": "home"
     }
+  },
+    {
+    "type": "console.topology/decorator/provider",
+    "properties": {
+      "id": "example-decorator",
+      "priority": 100,
+      "quadrant": "upperLeft",
+      "decorator": {
+        "$codeRef": "getExampleDecorator"
+      }
+    }
   }
 ]
